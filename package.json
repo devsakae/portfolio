@@ -24,6 +24,9 @@
     "tailwindcss": "3.3.2",
     "typescript": "5.0.4"
   },
+  "overrides": {
+    "websocket-driver": "^0.8.3"
+  },
   "devDependencies": {
     "@types/react": "^18.2.0",
     "@types/react-tag-input": "^6.6.1",
